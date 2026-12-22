@@ -1,0 +1,655 @@
+{
+  "id": "sample-interview-local-editing",
+  "name": "Why local editing",
+  "folder": ".",
+  "tracks": [
+    {
+      "id": "track-host",
+      "speakerId": "speaker-host",
+      "sourcePath": "recordings/interview-host.wav",
+      "workingWavPath": "media/host.wav",
+      "offsetMs": 0,
+      "denoiseEnabled": false,
+      "denoiseStrength": 0.7,
+      "durationMs": 23301
+    },
+    {
+      "id": "track-guest",
+      "speakerId": "speaker-guest",
+      "sourcePath": "recordings/interview-guest.wav",
+      "workingWavPath": "media/guest.wav",
+      "offsetMs": 0,
+      "denoiseEnabled": false,
+      "denoiseStrength": 0.7,
+      "durationMs": 23301
+    }
+  ],
+  "speakers": [
+    {
+      "id": "speaker-host",
+      "name": "Host"
+    },
+    {
+      "id": "speaker-guest",
+      "name": "Guest"
+    }
+  ],
+  "words": [
+    {
+      "id": "108a7642-8a7b-4c53-8795-f4bfc1e64046",
+      "text": "Welcome",
+      "originalText": "Welcome",
+      "startMs": 10,
+      "endMs": 500,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "ac923dd8-0e30-499b-b29f-ca06d2810fee",
+      "text": "back.",
+      "originalText": "back.",
+      "startMs": 500,
+      "endMs": 1000,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "725c2e07-af20-4cb7-8a13-7553e838cfa1",
+      "text": "Today",
+      "originalText": "Today",
+      "startMs": 1040,
+      "endMs": 1320,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "133b687b-98f0-428b-a9eb-c5ad9f5dfa13",
+      "text": "we",
+      "originalText": "we",
+      "startMs": 1320,
+      "endMs": 1440,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "6a3a5de8-54ec-436b-9bb9-a9e3832ae89d",
+      "text": "are",
+      "originalText": "are",
+      "startMs": 1440,
+      "endMs": 1630,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "37fffe3b-f1cc-4d2e-b249-83d02f224d1a",
+      "text": "talking",
+      "originalText": "talking",
+      "startMs": 1630,
+      "endMs": 2080,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "4903afe6-a89f-4c6a-9525-0d6a6c8c7ac2",
+      "text": "about",
+      "originalText": "about",
+      "startMs": 2080,
+      "endMs": 2400,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "e6b7a8dd-39d7-438a-a79a-2bc46a78dd92",
+      "text": "local",
+      "originalText": "local",
+      "startMs": 2400,
+      "endMs": 2720,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "2f78b5f9-36e5-4772-934f-37da66364ce7",
+      "text": "editing.",
+      "originalText": "editing.",
+      "startMs": 2720,
+      "endMs": 3200,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "d8533433-7098-406a-8384-0b9cb4b73b50",
+      "text": "Thanks",
+      "originalText": "Thanks",
+      "startMs": 4010,
+      "endMs": 4470,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "10f8fe99-b1c2-40f7-9697-fa57a4065dba",
+      "text": "for",
+      "originalText": "for",
+      "startMs": 4470,
+      "endMs": 4710,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "7383789d-7aaf-42d3-9650-1bdeaf3bc5cf",
+      "text": "having",
+      "originalText": "having",
+      "startMs": 4710,
+      "endMs": 5150,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "bbe73a91-273c-4669-97bf-75472d8f654e",
+      "text": "me.",
+      "originalText": "me.",
+      "startMs": 5360,
+      "endMs": 5380,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "8fcb35e9-e983-4db5-a984-67cd762366af",
+      "text": "I",
+      "originalText": "I",
+      "startMs": 5450,
+      "endMs": 5470,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "876aeac0-8d7d-4d07-bb50-757f86846736",
+      "text": "keep",
+      "originalText": "keep",
+      "startMs": 5470,
+      "endMs": 5750,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "f728a5c1-1f7a-4fea-a855-123acb299c74",
+      "text": "recordings",
+      "originalText": "recordings",
+      "startMs": 5750,
+      "endMs": 6510,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "048512c9-b105-4502-8d5a-190164c1fc52",
+      "text": "on",
+      "originalText": "on",
+      "startMs": 6510,
+      "endMs": 6650,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "eb8f9bd3-08b2-4db8-8008-b44014067b1c",
+      "text": "my",
+      "originalText": "my",
+      "startMs": 6660,
+      "endMs": 6810,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "74abb6f2-c693-462c-8f8a-dd53be573ec2",
+      "text": "own",
+      "originalText": "own",
+      "startMs": 6810,
+      "endMs": 7030,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "7d3780d3-cf8b-4d3b-9133-ae779cb3f5aa",
+      "text": "computer.",
+      "originalText": "computer.",
+      "startMs": 7030,
+      "endMs": 7680,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "c4ca2acb-7043-4370-8375-67189c71e93d",
+      "text": "Why",
+      "originalText": "Why",
+      "startMs": 8400,
+      "endMs": 8590,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "4dcfc240-e584-4f9c-9044-1db214ae788d",
+      "text": "does",
+      "originalText": "does",
+      "startMs": 8590,
+      "endMs": 8790,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "dfa2826b-07cd-4410-b0a2-f2fcd18922d3",
+      "text": "that",
+      "originalText": "that",
+      "startMs": 8880,
+      "endMs": 9090,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "a5471ecf-65f2-4322-b4e2-9be4cd2c7e56",
+      "text": "matter",
+      "originalText": "matter",
+      "startMs": 9090,
+      "endMs": 9470,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "cc64fa67-8fc4-4bd0-b8bd-3ed8fe7dc710",
+      "text": "for",
+      "originalText": "for",
+      "startMs": 9470,
+      "endMs": 9620,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "24720406-2b57-484a-b9db-691d33234201",
+      "text": "a",
+      "originalText": "a",
+      "startMs": 9720,
+      "endMs": 9740,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "c8a31480-d796-4a6b-9d5a-3f2356a2f3c6",
+      "text": "podcast?",
+      "originalText": "podcast?",
+      "startMs": 9720,
+      "endMs": 10310,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "33b80c97-ecd1-4800-8748-aafbe8db4275",
+      "text": "because",
+      "originalText": "because",
+      "startMs": 11060,
+      "endMs": 11250,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "a2b5aa48-3d47-457f-a71b-c67bc71f5045",
+      "text": "the",
+      "originalText": "the",
+      "startMs": 11620,
+      "endMs": 11690,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "7ae915fd-5579-4dfc-a440-2b58958f5142",
+      "text": "transcript",
+      "originalText": "transcript",
+      "startMs": 11690,
+      "endMs": 12320,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "066fba6c-54e7-4cc0-ab9c-fca92c1947a4",
+      "text": "and",
+      "originalText": "and",
+      "startMs": 12320,
+      "endMs": 12470,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "53f6f188-c937-4f8f-b041-2733c3b14a10",
+      "text": "the",
+      "originalText": "the",
+      "startMs": 12540,
+      "endMs": 12650,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "08bb2811-ac04-4261-91f2-bbc8eae61570",
+      "text": "audio",
+      "originalText": "audio",
+      "startMs": 12750,
+      "endMs": 13010,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "6c22af5c-184f-4b87-b83c-41640fc3e15a",
+      "text": "never",
+      "originalText": "never",
+      "startMs": 13010,
+      "endMs": 13320,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "66272261-e745-4b9f-a89d-1483af659b03",
+      "text": "have",
+      "originalText": "have",
+      "startMs": 13320,
+      "endMs": 13560,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "5236369e-6173-46e4-8f00-ea08d3c9dd7e",
+      "text": "to",
+      "originalText": "to",
+      "startMs": 13570,
+      "endMs": 13690,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "1169a28f-5ac2-4078-89b7-375466edab52",
+      "text": "leave",
+      "originalText": "leave",
+      "startMs": 13690,
+      "endMs": 14000,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "568f4faf-0fcd-40f7-848b-057f07f24a21",
+      "text": "the",
+      "originalText": "the",
+      "startMs": 14000,
+      "endMs": 14190,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "68988443-f896-4c8e-9b54-e7745465c15a",
+      "text": "machine.",
+      "originalText": "machine.",
+      "startMs": 14190,
+      "endMs": 14740,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "86484c46-a6ee-4d9e-9a9c-46957b8a6f1a",
+      "text": "Let's",
+      "originalText": "Let's",
+      "startMs": 15620,
+      "endMs": 16100,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "7943907a-89bb-4e70-84df-2d17c445e704",
+      "text": "try",
+      "originalText": "try",
+      "startMs": 16100,
+      "endMs": 16390,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "2a78d216-5cae-4371-8939-87921137133d",
+      "text": "a",
+      "originalText": "a",
+      "startMs": 16390,
+      "endMs": 16480,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "dce2b5aa-9a92-49ce-bc09-0dcd40c714fd",
+      "text": "noisy",
+      "originalText": "noisy",
+      "startMs": 16480,
+      "endMs": 16960,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "71925339-3cd7-451c-a074-5dec8199f8cc",
+      "text": "take.",
+      "originalText": "take.",
+      "startMs": 16960,
+      "endMs": 17510,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "4f875092-b225-4431-9438-36312ff4b066",
+      "text": "Can",
+      "originalText": "Can",
+      "startMs": 17510,
+      "endMs": 17640,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "546465d8-5f66-42a6-a575-8d41abdfdb46",
+      "text": "you",
+      "originalText": "you",
+      "startMs": 17640,
+      "endMs": 17770,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "3f19628c-1740-4000-ac83-12bc59b27066",
+      "text": "hear",
+      "originalText": "hear",
+      "startMs": 17770,
+      "endMs": 17920,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "b45fb927-bca9-4879-964f-e17da8e4f79f",
+      "text": "the",
+      "originalText": "the",
+      "startMs": 17950,
+      "endMs": 18080,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "f56a70da-52b1-4448-a379-9e9bc1f87cfa",
+      "text": "room?",
+      "originalText": "room?",
+      "startMs": 18080,
+      "endMs": 18360,
+      "speakerId": "speaker-host",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "213f0988-dbff-4f95-89b1-bc3a7e97fa58",
+      "text": "Yes,",
+      "originalText": "Yes,",
+      "startMs": 19060,
+      "endMs": 19360,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "d1032f23-1cce-40d5-b435-15f8a6bdf3bb",
+      "text": "turn",
+      "originalText": "turn",
+      "startMs": 19420,
+      "endMs": 19600,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "fe3599e7-789b-488b-a4da-ab423f3482be",
+      "text": "on",
+      "originalText": "on",
+      "startMs": 19840,
+      "endMs": 19860,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "204ea9d6-efe6-4709-b29d-7555df7cd265",
+      "text": "noise",
+      "originalText": "noise",
+      "startMs": 19920,
+      "endMs": 20200,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "5e132322-0192-4c1e-b639-bdfd79382b6e",
+      "text": "clean",
+      "originalText": "clean",
+      "startMs": 20200,
+      "endMs": 20550,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "ac152209-f57a-4d92-b812-1cfe2a61f72e",
+      "text": "up",
+      "originalText": "up",
+      "startMs": 20680,
+      "endMs": 20700,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "8b9b0c04-f125-400f-9f38-3fa6f4a6002c",
+      "text": "for",
+      "originalText": "for",
+      "startMs": 20700,
+      "endMs": 20910,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "fbe6a98a-4925-4c9d-ac86-c34b1a551074",
+      "text": "this",
+      "originalText": "this",
+      "startMs": 20910,
+      "endMs": 21190,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "184261c2-c289-4bad-996c-17c461815a06",
+      "text": "track",
+      "originalText": "track",
+      "startMs": 21200,
+      "endMs": 21580,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "c8431d7c-43c4-496f-bfb6-a0a06ca23f68",
+      "text": "and",
+      "originalText": "and",
+      "startMs": 21650,
+      "endMs": 21780,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "80393990-a511-4732-b794-75e1c71ad0e1",
+      "text": "listen",
+      "originalText": "listen",
+      "startMs": 21790,
+      "endMs": 22120,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    },
+    {
+      "id": "928096de-11fa-406c-bc53-10fe0aadc0cd",
+      "text": "again.",
+      "originalText": "again.",
+      "startMs": 22130,
+      "endMs": 22420,
+      "speakerId": "speaker-guest",
+      "isCut": false,
+      "isFiller": false
+    }
+  ],
+  "glossary": [
+    "Cutterance"
+  ],
+  "acceptedPauses": [],
+  "loudnessLufs": -16.0,
+  "transcriptionComplete": true
+}

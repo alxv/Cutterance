@@ -1,0 +1,48 @@
+{
+  "samples": [
+    {
+      "id": "solo-first-cut",
+      "name": "The first cut",
+      "summary": "A short solo episode with fillers, a long pause, and a misspelled name.",
+      "speakerCount": 1,
+      "projectFolder": "projects/solo-first-cut.cutterance",
+      "tryThis": [
+        "Cut the um and uh fillers",
+        "Review the long pause",
+        "Apply the Cutterance names suggestion"
+      ]
+    },
+    {
+      "id": "interview-local-editing",
+      "name": "Why local editing",
+      "summary": "A two-speaker interview on separate tracks. The guest recording has room noise.",
+      "speakerCount": 2,
+      "projectFolder": "projects/interview-local-editing.cutterance",
+      "tryThis": [
+        "Play both speakers from the transcript",
+        "Turn on noise cleanup for the guest",
+        "Rename a speaker"
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "id": "solo-first-cut",
+      "name": "Solo sample recording",
+      "group": "solo",
+      "fileName": "solo-first-cut.wav"
+    },
+    {
+      "id": "interview-host",
+      "name": "Interview host",
+      "group": "interview",
+      "fileName": "interview-host.wav"
+    },
+    {
+      "id": "interview-guest",
+      "name": "Interview guest",
+      "group": "interview",
+      "fileName": "interview-guest.wav"
+    }
+  ]
+}
