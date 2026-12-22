@@ -6,6 +6,24 @@ This alpha is audio-first. It supports one to four speaker files, offline Englis
 
 Repository: [https://github.com/alxv/Cutterance](https://github.com/alxv/Cutterance)
 
+## Screenshots
+
+Welcome screen, with recent projects that can be reopened:
+
+![Cutterance welcome screen](docs/screenshots/welcome.png)
+
+Bundled samples. Opening a sample copies it into Documents, so the original sample stays unchanged:
+
+![Cutterance sample projects](docs/screenshots/samples.png)
+
+Solo editor. Delete words in the transcript, review fillers and pauses, and export from the same window:
+
+![Cutterance solo transcript editor](docs/screenshots/editor.png)
+
+Two-speaker interview. Each speaker stays on a separate track, with noise cleanup and loudness on the left:
+
+![Cutterance interview editor](docs/screenshots/interview.png)
+
 ## Usage
 
 ### Requirements
